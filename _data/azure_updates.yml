@@ -1,14 +1,15 @@
+- text: 'Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria
+    East, Chile Central, Denmark East and Mexico Central'
+  meta: Storage · Today
+  dot: blue
 - text: 'Public Preview: ECMP Nexthop'
-  meta: Networking · 3 days ago
+  meta: Networking · 4 days ago
   dot: blue
 - text: 'Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September
     1, 2027'
-  meta: Compute · 3 days ago
+  meta: Compute · 4 days ago
   dot: blue
 - text: 'Generally Available: Azure Site Recovery support for zonal disaster recovery
     for Ultra disks'
-  meta: Management and governance · 4 days ago
+  meta: Management and governance · 6 days ago
   dot: blue
-- text: 'Public Preview: Optimize agents from insights in Foundry Agent Service'
-  meta: AI + machine learning · 4 days ago
-  dot: cyan
