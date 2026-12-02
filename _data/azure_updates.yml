@@ -1,15 +1,14 @@
-- text: 'Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria
-    East, Chile Central, Denmark East and Mexico Central'
-  meta: Storage · Today
+- text: 'Generally Available: Azure Database for MySQL Flexible Server in India South
+    Central'
+  meta: Databases · Today
   dot: blue
-- text: 'Public Preview: ECMP Nexthop'
-  meta: Networking · 4 days ago
+- text: 'Public Preview: PITR Immutability'
+  meta: Databases · Yesterday
   dot: blue
-- text: 'Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September
-    1, 2027'
-  meta: Compute · 4 days ago
+- text: 'Generally Available: Support for Up to Four Geo-Replicas with Hyperscale'
+  meta: Databases · Yesterday
   dot: blue
-- text: 'Generally Available: Azure Site Recovery support for zonal disaster recovery
-    for Ultra disks'
-  meta: Management and governance · 6 days ago
+- text: 'Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure
+    Database for MySQL'
+  meta: Databases · Yesterday
   dot: blue
