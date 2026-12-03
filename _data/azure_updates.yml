@@ -1,14 +1,13 @@
+- text: 'Public Preview: Shared capacity in Azure Virtual Network routing appliance'
+  meta: Networking · Today
+  dot: blue
 - text: 'Generally Available: Azure Database for MySQL Flexible Server in India South
     Central'
-  meta: Databases · Today
+  meta: Databases · Yesterday
   dot: blue
 - text: 'Public Preview: PITR Immutability'
-  meta: Databases · Yesterday
+  meta: Databases · 2 days ago
   dot: blue
 - text: 'Generally Available: Support for Up to Four Geo-Replicas with Hyperscale'
-  meta: Databases · Yesterday
-  dot: blue
-- text: 'Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure
-    Database for MySQL'
-  meta: Databases · Yesterday
+  meta: Databases · 2 days ago
   dot: blue
