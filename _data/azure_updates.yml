@@ -1,13 +1,15 @@
+- text: 'Generally Available: Configure server information exposure in Azure Application
+    Gateway'
+  meta: Launched · Today
+  dot: blue
+- text: 'Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure
+    Monitor pipeline'
+  meta: DevOps · Today
+  dot: blue
 - text: 'Public Preview: Shared capacity in Azure Virtual Network routing appliance'
-  meta: Networking · Today
+  meta: Networking · Yesterday
   dot: blue
 - text: 'Generally Available: Azure Database for MySQL Flexible Server in India South
     Central'
-  meta: Databases · Yesterday
-  dot: blue
-- text: 'Public Preview: PITR Immutability'
-  meta: Databases · 2 days ago
-  dot: blue
-- text: 'Generally Available: Support for Up to Four Geo-Replicas with Hyperscale'
   meta: Databases · 2 days ago
   dot: blue
