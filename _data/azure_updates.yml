@@ -1,15 +1,15 @@
 - text: 'Generally Available: Configure server information exposure in Azure Application
     Gateway'
-  meta: Launched · Today
+  meta: Launched · Yesterday
   dot: blue
 - text: 'Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure
     Monitor pipeline'
-  meta: DevOps · Today
+  meta: DevOps · Yesterday
   dot: blue
 - text: 'Public Preview: Shared capacity in Azure Virtual Network routing appliance'
-  meta: Networking · Yesterday
+  meta: Networking · 2 days ago
   dot: blue
 - text: 'Generally Available: Azure Database for MySQL Flexible Server in India South
     Central'
-  meta: Databases · 2 days ago
+  meta: Databases · 3 days ago
   dot: blue
