@@ -1,16 +1,16 @@
 - text: 'Public Preview: PostgreSQL 19 support for the AI extension stack on Azure
     Database for PostgreSQL'
-  meta: Databases · Today
+  meta: Databases · Yesterday
   dot: blue
 - text: 'Generally Available: Microsoft Azure now available from new cloud region
     in Taiwan'
-  meta: Regions & Datacenters · Yesterday
+  meta: Regions & Datacenters · 2 days ago
   dot: blue
 - text: 'Generally Available: Post-quantum TLS key exchange for Azure App Service
     and Azure Functions'
-  meta: Compute · 2 days ago
+  meta: Compute · 3 days ago
   dot: blue
 - text: 'Public Preview: Submit Databricks support cases directly from Azure Databricks
     workspaces'
-  meta: AI + machine learning · 2 days ago
+  meta: AI + machine learning · 3 days ago
   dot: cyan
