@@ -1,15 +1,15 @@
 - text: 'Generally Available: Azure Databricks Private network gateway'
-  meta: AI + machine learning · Yesterday
+  meta: AI + machine learning · 2 days ago
   dot: cyan
 - text: 'Generally Available: Service Tags for Inbound Access Rules in network security
     perimeter'
-  meta: Networking · 2 days ago
+  meta: Networking · 3 days ago
   dot: avanade
 - text: 'Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS
     to latest MDS'
-  meta: Databases · 2 days ago
+  meta: Databases · 3 days ago
   dot: blue
 - text: 'Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL
     elastic clusters'
-  meta: Databases · 2 days ago
+  meta: Databases · 3 days ago
   dot: blue
