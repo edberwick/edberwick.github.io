@@ -1,15 +1,13 @@
+- text: 'Generally Available: Vector data type support in mssql-python'
+  meta: Databases · Today
+  dot: blue
+- text: 'Generally Available: Vector data type support in tedious for Node.js'
+  meta: Databases · Today
+  dot: blue
 - text: 'Generally Available: Azure Databricks Private network gateway'
-  meta: AI + machine learning · 2 days ago
+  meta: AI + machine learning · 3 days ago
   dot: cyan
 - text: 'Generally Available: Service Tags for Inbound Access Rules in network security
     perimeter'
-  meta: Networking · 3 days ago
+  meta: Networking · 4 days ago
   dot: avanade
-- text: 'Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS
-    to latest MDS'
-  meta: Databases · 3 days ago
-  dot: blue
-- text: 'Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL
-    elastic clusters'
-  meta: Databases · 3 days ago
-  dot: blue
